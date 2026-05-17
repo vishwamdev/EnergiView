@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Panel 01 – Current Analytics</title>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/luxon@3"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-adapter-luxon"></script>
+
+  <link rel="stylesheet" href="analytics.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <h1>Power Analyzer Dashboard</h1>
+    <a href="index.html" class="home-btn">Home</a>
+  </header>
+
+  <!-- Chart Section -->
+  <main class="content">
+    <div class="chart-box">
+      <h2>Current Analytics (A)</h2>
+      <canvas id="currentChart"></canvas>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    © 2026 Power Analyzer
+  </footer>
+
+  <script src="analytics.js"></script>
+</body>
+</html>

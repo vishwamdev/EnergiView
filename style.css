@@ -1,0 +1,119 @@
+/* ===============================
+   Power Analyzer Dashboard Theme
+   Colors: Light Green & Ash (Haycarb style)
+   =============================== */
+
+:root {
+  --green: #6fbf9a;
+  --green-dark: #4aa37f;
+  --ash: #f2f2f2;
+  --ash-dark: #cfcfcf;
+  --text-dark: #2f2f2f;
+  --card-bg: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: var(--ash);
+  color: var(--text-dark);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ================= HEADER ================= */
+.header {
+  background: linear-gradient(90deg, var(--green-dark), var(--green));
+  padding: 18px 30px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.header h1 {
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+/* ================= PANEL GRID ================= */
+.panel-grid {
+  flex: 1;
+  padding: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+.panel-box {
+  background-color: var(--card-bg);
+  border-radius: 14px;
+  padding: 18px 20px 42px;
+  position: relative;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.panel-box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.18);
+}
+
+.panel-title {
+  text-align: center;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 14px;
+  color: var(--green-dark);
+}
+
+.edel-label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.edel-value {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 600;
+  color: #000000;
+}
+
+.view-link {
+  position: absolute;
+  bottom: 12px;
+  right: 16px;
+  font-size: 13px;
+  font-style: italic;
+  text-decoration: none;
+  color: var(--green-dark);
+}
+
+.view-link:hover {
+  text-decoration: underline;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+  text-align: right;
+  padding: 12px 24px;
+  font-size: 13px;
+  font-style: italic;
+  color: #555;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 600px) {
+  .header h1 {
+    font-size: 20px;
+  }
+
+  .edel-value {
+    font-size: 22px;
+  }
+}

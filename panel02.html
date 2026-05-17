@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Panel 02 – Power Analyzer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="panel.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header panel-header">
+    <h1>Power Analyzer Dashboard</h1>
+    <a href="index.html" class="home-btn">Home</a>
+  </header>
+
+  <!-- Main Content -->
+  <main class="panel-page">
+
+    <!-- Box 1: Current -->
+    <div class="data-box">
+      <div class="box-title">Current (A)</div>
+      <div class="row"><span>IA</span><span id="ia">--</span></div>
+      <div class="row"><span>IB</span><span id="ib">--</span></div>
+      <div class="row"><span>IC</span><span id="ic">--</span></div>
+      <div class="analytics" id="analytics-current">Analytics</div>
+    </div>
+
+    <!-- Box 2: Voltage LL -->
+    <div class="data-box">
+      <div class="box-title">Voltage (LL) (V)</div>
+      <div class="row"><span>V(AB)</span><span id="vab">--</span></div>
+      <div class="row"><span>V(BC)</span><span id="vbc">--</span></div>
+      <div class="row"><span>V(CA)</span><span id="vca">--</span></div>
+      <div class="analytics" id="analytics-voltage-ll"></div>
+    </div>
+
+    <!-- Box 3: Voltage LN -->
+    <div class="data-box">
+      <div class="box-title">Voltage (LN) (V)</div>
+      <div class="row"><span>V(AN)</span><span id="van">--</span></div>
+      <div class="row"><span>V(BN)</span><span id="vbn">--</span></div>
+      <div class="row"><span>V(CN)</span><span id="vcn">--</span></div>
+      <div class="analytics" id="analytics-voltage-ln"></div>
+    </div>
+
+    <!-- Box 4: Power -->
+    <div class="data-box">
+      <div class="box-title">Power Total</div>
+      <div class="row"><span>Active Power (kW)</span><span id="p">--</span></div>
+      <div class="row"><span>Reactive Power (kVar)</span><span id="q">--</span></div>
+      <div class="row"><span>Apparent Power (kVA)</span><span id="s">--</span></div>
+      <div class="analytics" id="analytics-power"></div>
+    </div>
+
+    <!-- Box 5: Power Factor -->
+    <div class="data-box center-box">
+      <div class="box-title">Power Factor</div>
+      <div class="center-value" id="pf">--</div>
+      <div class="analytics" id="analytics-pf"></div>
+    </div>
+
+    <!-- Box 6: Frequency -->
+    <div class="data-box center-box">
+      <div class="box-title">Frequency (Hz)</div>
+      <div class="center-value" id="freq">--</div>
+      <div class="analytics" id="analytics-frequency"></div>
+    </div>
+
+    <!-- Box 7: Energy -->
+    <div class="data-box">
+      <div class="box-title">Energy</div>
+      <div class="row"><span>Energy Delivered (kWh)</span><span id="edel">--</span></div>
+      <div class="row"><span>Energy Received (kWh)</span><span id="erec">--</span></div>
+      <div class="analytics" id="analytics-energy"></div>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">© 2026 Power Analyzer</footer>
+
+  <script src="panel.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Panel 01 - Frequency Analytics</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="panel.css">
+  <link rel="stylesheet" href="analytics_voltage.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/luxon@3"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-adapter-luxon"></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" style="justify-content: flex-start; position: relative;">
+    <h1 style="flex-grow:1; cursor:pointer;" onclick="window.location.href='index.html';">Power Analyzer Dashboard</h1>
+    <a href="index.html" class="home-btn" style="position:absolute; top:40px; right:30px;">Home</a>
+  </header>
+
+  <!-- Main Content -->
+  <main class="panel-page">
+    <div class="chart-box">
+      <canvas id="frequencyChart"></canvas>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">© 2026 Power Analyzer</footer>
+
+  <script src="panel01_analytics_frequency.js"></script>
+</body>
+</html>

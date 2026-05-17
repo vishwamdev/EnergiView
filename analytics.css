@@ -1,0 +1,63 @@
+/* ===== GLOBAL ===== */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f5;
+  color: #333;
+}
+
+/* ===== HEADER ===== */
+.header {
+  background: linear-gradient(90deg, #8fcf9b, #e0e0e0);
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.home-btn {
+  text-decoration: none;
+  background-color: #4caf50;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.home-btn:hover {
+  background-color: #3e8e41;
+}
+
+/* ===== CONTENT ===== */
+.content {
+  padding: 40px;
+}
+
+.chart-box {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.chart-box h2 {
+  margin-bottom: 20px;
+  color: #2f6f4f;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  position: fixed;
+  bottom: 10px;
+  right: 20px;
+  font-style: italic;
+  font-size: 13px;
+  color: #555;
+}
+
